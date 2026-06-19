@@ -15,3 +15,4 @@ public class Main {
         downloader.download(url, outputFolder);
     }
 }
+//https://fsn1-speed.hetzner.com/100MB.bin
