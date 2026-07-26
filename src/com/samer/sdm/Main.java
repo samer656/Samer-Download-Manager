@@ -1,3 +1,7 @@
+package com.samer.sdm;
+
+import com.samer.sdm.download.Downloader;
+
 import java.util.Scanner;
 
 /**
